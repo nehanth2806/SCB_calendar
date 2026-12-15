@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Calendar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="toolbar">
+      <button id="prev" aria-label="Previous month">&#8249;</button>
+      <h1 id="monthLabel"></h1>
+      <button id="next" aria-label="Next month">&#8250;</button>
+      <button id="today" class="ghost">Today</button>
+    </header>
+
+    <section class="calendar">
+      <div class="weekdays" id="weekdays"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="panel" id="panel">
+      <h2 id="panelTitle">Select a day</h2>
+      <ul id="eventList"></ul>
+      <form id="eventForm" hidden>
+        <input id="eventTitle" type="text" placeholder="Add an event" required maxlength="80" />
+        <input id="eventTime" type="time" />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
